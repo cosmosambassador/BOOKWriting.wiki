@@ -1,7 +1,4 @@
-Here's a footer you can paste at the bottom of the `README.md` in your BOOKwriter repository:
-
-```markdown
----
+``---
 
 <p align="center">
   <strong>BOOKwriter</strong> · A project of <strong>American Communications Online (ACO)</strong><br>
@@ -19,6 +16,3 @@ Here's a footer you can paste at the bottom of the `README.md` in your BOOKwrite
   <em>Never Erase. Only Add.</em><br>
   <sub>© 2026 Theresa Janette Morris · American Communications Online · All rights reserved.</sub>
 </p>
-```
-
-It shows the project name, your name and title, ACO, your city, three public links, your archival rule and a copyright line. If you want BOOKwriter to be open source instead of all rights reserved, replace that last line with the license you choose, such as MIT or CC BY 4.0.
