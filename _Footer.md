@@ -1,4 +1,3 @@
-``---
 
 <p align="center">
   <strong>BOOKwriter</strong> · A project of <strong>American Communications Online (ACO)</strong><br>
